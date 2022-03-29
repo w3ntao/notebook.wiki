@@ -13,3 +13,6 @@
 
 ## shell
 * fish, oh-my-fish (theme lambda)
+
+## terminal
+* Hyper
