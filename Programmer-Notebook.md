@@ -1,6 +1,6 @@
 ## fonts
 * Fira Code
-* Jetbrains Mono
+* JetBrains Mono
 
 
 ## color theme
@@ -11,3 +11,5 @@
 * rainbow brackets (for VS-Code and JetBrains)
 * indent rainbow (For VS-Code)
 
+## shell
+* fish, oh-my-fish (theme lambda)
