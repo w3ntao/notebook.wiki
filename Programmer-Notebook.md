@@ -1,4 +1,4 @@
-## fonts
+## font
 * Fira Code
 * JetBrains Mono
 
@@ -7,7 +7,7 @@
 * Monokai++ (for VS-Code)
 * Base16 Monokai (for JetBrains)
 
-## plugins
+## plugin
 * rainbow brackets (for VS-Code and JetBrains)
 * indent rainbow (For VS-Code)
 
@@ -17,6 +17,6 @@
 ## terminal
 * Hyper
 
-## utilities
+## utility
 * tig
 * ag
