@@ -16,3 +16,7 @@
 
 ## terminal
 * Hyper
+
+## utilities
+* tig
+* ag
