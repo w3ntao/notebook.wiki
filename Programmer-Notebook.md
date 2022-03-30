@@ -1,6 +1,9 @@
 ## font
 * Fira Code
+* Fira Code Powerline
+* Fira Code Retina
 * JetBrains Mono
+* Source Code Pro
 
 
 ## color theme
