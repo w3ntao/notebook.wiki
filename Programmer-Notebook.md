@@ -12,7 +12,8 @@
 * indent rainbow (For VS-Code)
 
 ## shell
-* fish, oh-my-fish (theme lambda/neolambda)
+* fish
+* oh-my-fish theme: lambda, clearance
 
 ## terminal
 * Hyper
