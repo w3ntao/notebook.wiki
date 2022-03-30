@@ -12,10 +12,11 @@
 * indent rainbow (For VS-Code)
 
 ## shell
-* fish, oh-my-fish (theme lambda)
+* fish, oh-my-fish (theme lambda/neolambda)
 
 ## terminal
 * Hyper
+* Windows Terminal
 
 ## utility
 * tig
