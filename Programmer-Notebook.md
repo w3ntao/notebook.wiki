@@ -17,6 +17,7 @@
 ## terminal
 * Hyper
 * Windows Terminal
+* [Warp](https://www.warp.dev/)
 
 ## utility
 * tig
