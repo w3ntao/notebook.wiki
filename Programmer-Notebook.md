@@ -22,4 +22,4 @@
 ## utility
 * tig
 * ag
-* WSL2
+* wsl2
