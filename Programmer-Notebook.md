@@ -21,3 +21,4 @@
 ## utility
 * tig
 * ag
+* WSL2
