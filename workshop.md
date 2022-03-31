@@ -16,7 +16,11 @@
 
 ## shell
 * fish
-* oh-my-fish theme: lambda, clearance
+* oh-my-fish theme: 
+  * [omega](https://github.com/w3ntao/omega)
+  * [one-clearance](https://github.com/w3ntao/one-clearance)
+  * lambda
+  * clearance
 
 ## terminal
 * Hyper
