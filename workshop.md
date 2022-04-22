@@ -4,6 +4,7 @@
 * Fira Code Retina
 * JetBrains Mono
 * Source Code Pro
+* [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
 
 
 ## color theme
