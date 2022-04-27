@@ -15,6 +15,8 @@ Stanford CS 111: Operating Systems Principles: https://web.stanford.edu/~ouster/
 
 Misc.:
 * [OS: 3 easy pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) and https://github.com/remzi-arpacidusseau/ostep-projects
+* https://pages.cs.wisc.edu/~remzi/teaching
+* https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021
 * Write an OS in Rust (https://os.phil-opp.com/)
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
