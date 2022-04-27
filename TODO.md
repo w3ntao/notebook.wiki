@@ -14,6 +14,7 @@ https://github.com/rui314/chibicc: a C compiler，不久后会出书
 Stanford CS 111: Operating Systems Principles: https://web.stanford.edu/~ouster/cs111-spring21
 
 Misc.:
+* [OS: 3 easy pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) and https://github.com/remzi-arpacidusseau/ostep-projects
 * Write an OS in Rust (https://os.phil-opp.com/)
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
