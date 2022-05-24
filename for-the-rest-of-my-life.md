@@ -22,4 +22,9 @@ Misc.:
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
 
+## SICP
+想再看一遍英文版
+* 官网：https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book-Z-H-4.html#%_toc_start
+* 更好的数学公式（已下载到我的library）：https://sicpebook.wordpress.com/ebook/
+
 
