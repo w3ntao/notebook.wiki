@@ -8,6 +8,8 @@
 
 https://github.com/rui314/chibicc: a C compiler，不久后会出书
 
+[Kaleidoscope: Implementing a Language with LLVM](https://llvm.org/docs/tutorial/)
+
 [An Incremental Approach to Compiler Construction](http://scheme2006.cs.uchicago.edu/11-ghuloum.pdf) by Abdulaziz Ghuloum
 
 
