@@ -4,7 +4,7 @@
 
 
 ## Engineering a Compiler
-[crafting interpreters](https://craftinginterpreters.com/)：据说评价很高，实践性很强
+[crafting interpreters](https://craftinginterpreters.com/contents.html)：网页版全免费，据说评价很高，实践性很强
 
 https://github.com/rui314/chibicc: a C compiler，不久后会出书
 
@@ -23,6 +23,9 @@ Misc.:
 * Write an OS in Rust (https://os.phil-opp.com/)
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
+
+## Understanding computation
+在德国亚马逊买英文版寄回来
 
 ## SICP
 想再看一遍英文版
