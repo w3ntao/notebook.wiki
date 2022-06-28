@@ -1,5 +1,3 @@
-# For the rest of my life
-
 ## Ray Tracing
 * 完成tracing weekend series (正在做)
 * 好好看看smallpt
