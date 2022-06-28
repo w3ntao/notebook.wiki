@@ -25,8 +25,8 @@ Misc.:
 * https://github.com/cfenollosa/os-tutorial
 
 ## More courses
-Stanford CS 149 (parallel computing): https://gfxcourses.stanford.edu/cs149/fall21/
-Stanford CS 143 (compiler): https://web.stanford.edu/class/cs143/
+* Stanford CS 149 (parallel computing): https://gfxcourses.stanford.edu/cs149/fall21/
+* Stanford CS 143 (compiler): https://web.stanford.edu/class/cs143/
 
 
 ## Understanding computation
