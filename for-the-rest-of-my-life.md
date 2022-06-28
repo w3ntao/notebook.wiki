@@ -24,6 +24,11 @@ Misc.:
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
 
+## More courses
+Stanford CS 149 (parallel computing): https://gfxcourses.stanford.edu/cs149/fall21/
+Stanford CS 143 (compiler): https://web.stanford.edu/class/cs143/
+
+
 ## Understanding computation
 在德国亚马逊买英文版寄回来
 
