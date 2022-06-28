@@ -16,7 +16,8 @@ https://github.com/rui314/chibicc: a C compiler，不久后会出书
 
 
 ## Build an Operating System
-Stanford CS 111: Operating Systems Principles: https://web.stanford.edu/~ouster/cs111-spring21
+* MIT 6.S081
+* Stanford CS 111: Operating Systems Principles: https://web.stanford.edu/~ouster/cs111-spring21
 
 Misc.:
 * [OS: 3 easy pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) and https://github.com/remzi-arpacidusseau/ostep-projects
