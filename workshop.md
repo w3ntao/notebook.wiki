@@ -1,10 +1,8 @@
 ## font
-* Fira Code
-* Fira Code Powerline
-* Fira Code Retina
+* Fira Code, Fira Code Powerline, Fira Code Retina
 * JetBrains Mono
-* Source Code Pro
 * Cascadia Code
+* Source Code Pro
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
 
 
