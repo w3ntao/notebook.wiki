@@ -4,17 +4,6 @@
 * adjust epsilon (INTERSECT_OFFSET) according to size of the scene
 * Multiple Importance Sampling: https://www.cs.jhu.edu/~misha/ReadingSeminar/Papers/Veach95.pdf
 
-
-## Engineering a Compiler
-[crafting interpreters](https://craftinginterpreters.com/contents.html)：网页版全免费，据说评价很高，实践性很强
-
-https://github.com/rui314/chibicc: a C compiler，不久后会出书
-
-[Kaleidoscope: Implementing a Language with LLVM](https://llvm.org/docs/tutorial/)
-
-[An Incremental Approach to Compiler Construction](http://scheme2006.cs.uchicago.edu/11-ghuloum.pdf) by Abdulaziz Ghuloum
-
-
 ## Build an Operating System
 * MIT 6.S081
 * Stanford CS 111: Operating Systems Principles: https://web.stanford.edu/~ouster/cs111-spring21
@@ -26,6 +15,15 @@ Misc.:
 * Write an OS in Rust (https://os.phil-opp.com/)
 * [write your own OS from scratch (udemy)](https://www.udemy.com/course/writing-your-own-operating-system-from-scratch/)
 * https://github.com/cfenollosa/os-tutorial
+
+## Engineering a Compiler
+[crafting interpreters](https://craftinginterpreters.com/contents.html)：网页版全免费，据说评价很高，实践性很强
+
+https://github.com/rui314/chibicc: a C compiler，不久后会出书
+
+[Kaleidoscope: Implementing a Language with LLVM](https://llvm.org/docs/tutorial/)
+
+[An Incremental Approach to Compiler Construction](http://scheme2006.cs.uchicago.edu/11-ghuloum.pdf) by Abdulaziz Ghuloum
 
 ## More courses
 * Stanford CS 149 (parallel computing): https://gfxcourses.stanford.edu/cs149/fall21/
