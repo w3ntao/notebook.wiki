@@ -1,6 +1,8 @@
 ## Ray Tracing
-* 完成tracing weekend series (正在做)
-* 好好看看smallpt
+已完成，已公开。以后有空的话，回来做
+* photon mapping: https://www.reddit.com/r/coms30115/comments/bbnxf7/photon_mapping_resources/
+* adjust epsilon (INTERSECT_OFFSET) according to size of the scene
+* Multiple Importance Sampling: https://www.cs.jhu.edu/~misha/ReadingSeminar/Papers/Veach95.pdf
 
 
 ## Engineering a Compiler
