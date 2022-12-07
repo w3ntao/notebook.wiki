@@ -1,9 +1,15 @@
 ## font
-* Fira Code, Fira Code Powerline, Fira Code Retina
 * JetBrains Mono
+* Input Mono
+* Inconsolata
+* recursive
+* Gintronic
+* IBM Plex Mono
+* Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
-* Source Code Pro
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
+* Linux Libertine
+* Linux Biolinum
 
 
 ## color theme
@@ -31,5 +37,5 @@
 
 ## utility
 * tig
-* ag
+* silversearcher-ag
 * wsl2
