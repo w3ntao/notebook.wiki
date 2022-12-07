@@ -40,3 +40,14 @@
 * clang-format
 * silversearcher-ag
 * wsl2
+
+## input method
+* fcitx5
+* fcitx5-rime
+
+## sync/backup
+* dropbox
+
+bring back dropbox icon tray:
+Disable GNOME Extension TopIcons Plus and instead install and enable gnome-shell-extension-appindicator, reboot, done.
+https://github.com/ubuntu/gnome-shell-extension-appindicator
