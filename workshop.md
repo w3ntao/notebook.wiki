@@ -1,6 +1,6 @@
 ## font
 * JetBrains Mono
-* Input Mono
+* [Input Mono](https://input.djr.com)
 * Inconsolata
 * recursive
 * Gintronic
@@ -37,5 +37,6 @@
 
 ## utility
 * tig
+* clang-format
 * silversearcher-ag
 * wsl2
