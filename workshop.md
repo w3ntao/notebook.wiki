@@ -13,7 +13,7 @@
 
 
 ## color theme
-* Monokai++ (for VS-Code)
+* Monokai Unified, Monokai++ (for VS-Code)
 * Base16 Monokai (for JetBrains)
 * MonokaiVibrant (for Visual Studio IDE)
 
