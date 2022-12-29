@@ -48,6 +48,11 @@
 ## sync/backup
 * dropbox
 
+## Gnome:
+
+How to prevent Gnome-shell's Alt+Tab from grouping windows from similar apps?
+https://superuser.com/questions/394376/how-to-prevent-gnome-shells-alttab-from-grouping-windows-from-similar-apps
+
 bring back dropbox icon tray:
 Disable GNOME Extension TopIcons Plus and instead install and enable gnome-shell-extension-appindicator, reboot, done.
 https://github.com/ubuntu/gnome-shell-extension-appindicator
