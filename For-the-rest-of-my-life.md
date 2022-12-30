@@ -1,6 +1,6 @@
 ## Graphics
 Nori: https://wjakob.github.io/nori/
-(for **Multiple Importance Sampling**)
+(**Multiple Importance Sampling**)
 
 
 ## Hacking an Operating System
