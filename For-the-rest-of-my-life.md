@@ -1,3 +1,8 @@
+## Graphics
+Nori: https://wjakob.github.io/nori/
+(for **Multiple Importance Sampling**)
+
+
 ## Hacking an Operating System
 * NJU OS: http://jyywiki.cn/OS/2022/ （最最简单的）
 * https://pages.cs.wisc.edu/~remzi/Classes/537/Fall2021 (可能这个是最容易上手的)
