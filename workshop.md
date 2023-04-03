@@ -1,12 +1,15 @@
 ## font
+### fixed width
 * JetBrains Mono
 * [Input Mono](https://input.djr.com)
-* Inconsolata
-* recursive
-* Gintronic
-* IBM Plex Mono
+* [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
+* [recursive](https://fonts.google.com/specimen/Recursive)
+* [Gintronic](https://github.com/Mark2Mark/gintronic)
+* [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)
 * Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
+
+### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
 * Linux Libertine
 * Linux Biolinum
