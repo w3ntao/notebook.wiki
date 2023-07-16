@@ -3,6 +3,7 @@
 * JetBrains Mono
 * [Input Mono](https://input.djr.com)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
+* [PT Mono](https://fonts.google.com/specimen/PT+Mono)
 * [Consolas](https://www.dafontfree.io/consolas-font/)
 * [recursive](https://fonts.google.com/specimen/Recursive)
 * [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)
