@@ -3,7 +3,7 @@
 * JetBrains Mono
 * [Input Mono](https://input.djr.com)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
-* [PT Mono](https://fonts.google.com/specimen/PT+Mono)
+* [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
 * [Consolas](https://www.dafontfree.io/consolas-font/)
 * Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
