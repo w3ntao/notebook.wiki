@@ -42,6 +42,13 @@
 * clang-format
 * silversearcher-ag
 * wsl2
+* git config:
+```
+git config
+--global
+alias.hist
+"log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
+```
 
 ## input method
 * fcitx5
