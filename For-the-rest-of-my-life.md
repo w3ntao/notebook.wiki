@@ -17,6 +17,9 @@ Misc.:
 * https://github.com/cfenollosa/os-tutorial
 
 ## Engineering a Compiler
+
+[Write An Interpreter in Go](https://interpreterbook.com/)
+
 [crafting interpreters](https://craftinginterpreters.com/contents.html)：网页版全免费，据说评价很高，实践性很强
 
 https://github.com/rui314/chibicc: a C compiler，不久后会出书
