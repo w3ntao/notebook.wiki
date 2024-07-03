@@ -2,6 +2,7 @@
 ### fixed width
 * JetBrains Mono
 * [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
+* [Intel One Mono](https://github.com/intel/intel-one-mono)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
 * [Input Mono](https://input.djr.com)
 * [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
