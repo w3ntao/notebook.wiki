@@ -9,6 +9,7 @@
 * [Consolas](https://www.dafontfree.io/consolas-font/)
 * Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
+* [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
 
 ### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
