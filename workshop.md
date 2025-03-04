@@ -36,7 +36,7 @@
 * tmux
 
 ## terminal
-* Hyper
+* [Hyper](https://hyper.is/)
 * Windows Terminal
 * [Warp](https://www.warp.dev/)
 
@@ -55,7 +55,6 @@ alias.hist
 
 ## input method
 * fcitx5
-* fcitx5-rime
 
 ## sync/backup
 * dropbox
