@@ -1,6 +1,6 @@
 ## font
 ### fixed width
-* JetBrains Mono
+* [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
 * [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
 * [Input Mono](https://input.djr.com)
@@ -13,7 +13,7 @@
 
 ### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
-* Linux Libertine
+* [Linux Libertine](https://www.dafont.com/linux-libertine.font)
 * [Linux Biolinum](https://www.dafont.com/linux-biolinum.font)
 
 
