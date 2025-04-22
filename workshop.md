@@ -5,6 +5,7 @@
 * [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
 * [Input Mono](https://input.djr.com)
 * [Intel One Mono](https://github.com/intel/intel-one-mono)
+* [Nerd Fonts](https://www.nerdfonts.com/font-downloads)
 * Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
 * [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
