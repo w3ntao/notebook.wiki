@@ -14,7 +14,7 @@
 ### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
 * Linux Libertine
-* Linux Biolinum
+* [Linux Biolinum](https://www.dafont.com/linux-biolinum.font)
 
 
 ## color theme
