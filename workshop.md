@@ -1,15 +1,15 @@
 ## font
 ### fixed width
 * JetBrains Mono
-* [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
-* [Intel One Mono](https://github.com/intel/intel-one-mono)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
+* [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
 * [Input Mono](https://input.djr.com)
-* [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
-* [Consolas](https://www.dafontfree.io/consolas-font/)
+* [Intel One Mono](https://github.com/intel/intel-one-mono)
 * Fira Code, Fira Code Powerline, Fira Code Retina
 * Cascadia Code
-* [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
+* [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
+* [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
+* [Consolas](https://www.dafontfree.io/consolas-font/)
 
 ### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
