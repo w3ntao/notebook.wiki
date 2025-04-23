@@ -43,10 +43,7 @@
 * [Warp](https://www.warp.dev/)
 
 ## utility
-* tig
-* clang-format
-* silversearcher-ag
-* wsl2
+* sudo apt install fish tig tmux silversearcher-ag
 * git config:
 ```
 git config --global alias.hist \
