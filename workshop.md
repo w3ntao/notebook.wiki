@@ -9,7 +9,7 @@
 * [Nerd Fonts](https://www.nerdfonts.com/font-downloads)
 * [Fira Code](https://github.com/tonsky/FiraCode)
 * [Cascadia Code](https://github.com/microsoft/cascadia-code)
-* [PT Mono](https://fonts.google.com/specimen/PT+Mono), [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
+* [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
 * [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
 * [Consolas](https://www.dafontfree.io/consolas-font/)
 
