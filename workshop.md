@@ -43,9 +43,10 @@
 * [Warp](https://www.warp.dev/)
 
 ## utility
-* sudo apt install fish tig tmux silversearcher-ag
+* sudo apt install fish vim tig tmux silversearcher-ag
 * git config:
 ```
+git config --global core.editor "vim"
 git config --global alias.hist \
 "log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
 ```
