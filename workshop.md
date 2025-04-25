@@ -44,7 +44,8 @@
 
 ## basic config
 ```
-$ sudo apt install fish vim tig tmux silversearcher-ag
+$ sudo apt install fish vim tig tmux cmake silversearcher-ag build-essential nvidia-cuda-toolkit
+$ sudo apt download
 
 $ git config --global core.editor "vim"
 $ git config --global alias.hist \
