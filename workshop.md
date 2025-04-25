@@ -52,6 +52,13 @@ $ git config --global alias.hist \
 "log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
 ```
 
+## Debian/Ubuntu install fonts:
+```
+$ mkdir ~/.local/share/fonts
+$ cp -r fonts ~/.local/share/fonts/
+$ fc-cache -fv
+```
+
 ## input method
 * fcitx5
 
