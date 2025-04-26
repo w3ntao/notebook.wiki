@@ -63,7 +63,12 @@ $ fc-cache -fv
 ```
 
 ## input method
-* fcitx5
+```
+$ sudo apt install fcitx5 fcitx5-chinese-addons
+
+# for fish shell:
+$ set -Ux GTK_IM_MODULE fcitx
+```
 
 ## sync/backup
 * dropbox
