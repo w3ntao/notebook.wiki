@@ -30,7 +30,7 @@
 
 ## shell
 * fish
-* oh-my-fish theme: 
+* [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) theme: 
   * [omega](https://github.com/w3ntao/omega)
   * [one-clearance](https://github.com/w3ntao/one-clearance)
   * lambda
