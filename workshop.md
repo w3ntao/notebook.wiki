@@ -21,7 +21,7 @@
 
 ## color theme
 * Monokai Unified, Monokai++ (for VS-Code)
-* Monokai Class from [Monokai Pro](https://plugins.jetbrains.com/plugin/13643-monokai-pro-theme) (for JetBrains)
+* `Monokai Class` and `Monokai Pro (Filter Spectrum)` from [Monokai Pro](https://plugins.jetbrains.com/plugin/13643-monokai-pro-theme) (for JetBrains)
 * [MonokaiVibrant](https://marketplace.visualstudio.com/items?itemName=s3gf4ult.monokai-vibrant) (for Visual Studio IDE)
 
 ## plugin
