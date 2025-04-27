@@ -70,7 +70,7 @@ $ sudo apt install fcitx5 fcitx5-chinese-addons
 # for fish shell:
 $ set -Ux GTK_IM_MODULE fcitx
 
-# for bash: add to ~/.bashrc:
+# add these to /etc/environment:
 export XMODIFIERS=@im=fcitx
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
