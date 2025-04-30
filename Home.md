@@ -76,6 +76,11 @@ export QT_IM_MODULE=fcitx
 ## sync/backup
 * dropbox
 
+install dropbox:
+`$ sudo apt install nautilus-dropbox`
+and then install Dropbox Headless via command line
+https://askubuntu.com/questions/154671/dropbox-install-stuck-at-99-how-do-i-fix-it-and-any-dpkg-errors
+
 ## Gnome:
 
 How to prevent Gnome-shell's Alt+Tab from grouping windows from similar apps?
