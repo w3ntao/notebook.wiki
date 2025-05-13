@@ -55,7 +55,7 @@ $ git config --global user.name "Wentao Liu"
 $ git config --global user.email "wentao.liu.zero@outlook.com"
 ```
 
-## Debian/Ubuntu install fonts:
+## Debian/Ubuntu install fonts
 ```
 $ mkdir ~/.local/share/fonts
 $ cp -r fonts ~/.local/share/fonts/
@@ -72,6 +72,9 @@ export XMODIFIERS=@im=fcitx
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 ```
+
+## Debian CUDA
+add `CUDACXX=/usr/local/cuda/bin/nvcc` to `/etc/environment`, this could help CLion cmake locate nvcc
 
 ## sync/backup
 * dropbox
