@@ -74,7 +74,7 @@ export QT_IM_MODULE=fcitx
 ```
 
 ## install CUDA
-follow
+follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
 ## Debian/Ubuntu /etc/environment
 ```
