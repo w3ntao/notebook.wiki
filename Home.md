@@ -73,8 +73,20 @@ export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 ```
 
-## Debian CUDA
-add `CUDACXX=/usr/local/cuda/bin/nvcc` to `/etc/environment`, this could help CLion cmake locate nvcc
+## install CUDA
+follow
+
+## Debian/Ubuntu /etc/environment
+```
+$ cat /etc/environment
+
+PATH="$PATH:/usr/local/cuda/bin"
+CUDACXX=/usr/local/cuda/bin/nvcc
+
+GTK_IM_MODULE=fcitx
+QT_IM_MODULE=fcitx
+XMODIFIERS=@im=fcitx
+```
 
 ## sync/backup
 * dropbox
