@@ -80,7 +80,8 @@ follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 ```
 $ cat /etc/environment
 
-PATH="$PATH:/usr/local/cuda/bin"
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/snap/bin"
+
 CUDACXX=/usr/local/cuda/bin/nvcc
 
 GTK_IM_MODULE=fcitx
