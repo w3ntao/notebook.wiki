@@ -55,6 +55,22 @@ $ git config --global user.name "Wentao Liu"
 $ git config --global user.email "wentao.liu.zero@outlook.com"
 ```
 
+## Debian/Ubuntu /etc/environment
+```
+$ cat /etc/environment
+
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/snap/bin"
+
+CUDACXX=/usr/local/cuda/bin/nvcc
+
+GTK_IM_MODULE=fcitx
+QT_IM_MODULE=fcitx
+XMODIFIERS=@im=fcitx
+```
+
+## install CUDA
+follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
+
 ## Debian/Ubuntu install fonts
 ```
 $ mkdir ~/.local/share/fonts
@@ -73,21 +89,17 @@ export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 ```
 
-## install CUDA
-follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
-
-## Debian/Ubuntu /etc/environment
+## Ubuntu update all firmware
 ```
-$ cat /etc/environment
-
-PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/snap/bin"
-
-CUDACXX=/usr/local/cuda/bin/nvcc
-
-GTK_IM_MODULE=fcitx
-QT_IM_MODULE=fcitx
-XMODIFIERS=@im=fcitx
+$ sudo apt update \
+    && sudo apt install fwupd \
+    && fwupdmgr refresh --force \
+    && fwupdmgr get-updates \
+    && fwupdmgr update
 ```
+
+https://askubuntu.com/questions/1394105/how-can-i-upgrade-my-device-firmware-from-the-command-line
+
 
 ## sync/backup
 * dropbox
