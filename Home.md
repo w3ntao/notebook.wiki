@@ -44,7 +44,7 @@
 
 ## basic config
 ```
-$ sudo apt install fish vim tig tmux libfuse2 cmake silversearcher-ag build-essential nvidia-cuda-toolkit
+$ sudo apt install fish vim tig wget tmux libfuse2 cmake silversearcher-ag build-essential nvidia-cuda-toolkit
 $ sudo apt download
 
 $ git config --global core.editor "vim"
