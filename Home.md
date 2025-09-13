@@ -44,7 +44,7 @@
 
 ## basic config
 ```
-$ sudo apt install fish vim tig wget curl locate tmux libfuse2 cmake silversearcher-ag build-essential chromium
+$ sudo apt install fish vim tig wget curl locate tmux ttf-mscorefonts-installer cmake silversearcher-ag build-essential chromium  libfuse2
 $ sudo apt download
 
 $ git config --global core.editor "vim"
