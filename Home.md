@@ -28,13 +28,18 @@
 * indent rainbow (For VS-Code)
 
 ## shell
-* fish
+* fish - Oh My Fish
 * [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) theme: 
   * [omega](https://github.com/w3ntao/omega)
   * [one-clearance](https://github.com/w3ntao/one-clearance)
   * lambda
   * clearance
-* tmux
+
+install:
+```
+$ curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
+$ curl https://raw.githubusercontent.com/w3ntao/install-omf-theme/refs/heads/main/install.sh | bash
+```
 
 ## terminal
 * [Hyper](https://hyper.is/)
