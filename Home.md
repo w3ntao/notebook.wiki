@@ -1,6 +1,5 @@
 ## font
 ### fixed width
-* [w3ntao/fonts](https://github.com/w3ntao/fonts)
 * [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)
 * [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
 * [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
@@ -72,8 +71,9 @@ XMODIFIERS=@im=fcitx
 follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
 ## Debian/Ubuntu install fonts
+[w3ntao/fonts](https://github.com/w3ntao/fonts)
+
 ```
-# https://github.com/w3ntao/fonts
 $ curl https://raw.githubusercontent.com/w3ntao/fonts/refs/heads/master/install.sh | bash
 ```
 
