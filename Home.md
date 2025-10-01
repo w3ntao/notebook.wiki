@@ -122,6 +122,8 @@ and then install Dropbox Headless via command line
 https://askubuntu.com/questions/154671/dropbox-install-stuck-at-99-how-do-i-fix-it-and-any-dpkg-errors
 
 ## Gnome:
+install GNOME extension gTile
+https://extensions.gnome.org/extension/28/gtile
 
 How to prevent Gnome-shell's Alt+Tab from grouping windows from similar apps?
 https://superuser.com/questions/394376/how-to-prevent-gnome-shells-alttab-from-grouping-windows-from-similar-apps
