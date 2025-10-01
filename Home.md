@@ -17,6 +17,12 @@
 * [Linux Libertine](https://www.dafont.com/linux-libertine.font)
 * [Linux Biolinum](https://www.dafont.com/linux-biolinum.font)
 
+### install fonts
+[w3ntao/fonts](https://github.com/w3ntao/fonts)
+```
+$ curl https://raw.githubusercontent.com/w3ntao/fonts/refs/heads/master/install.sh | bash
+```
+
 
 ## color theme
 * Monokai Unified, Monokai++ (for VS-Code)
@@ -35,10 +41,11 @@
   * lambda
   * clearance
 
-install:
+install OMF and themes:
 ```
 $ curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
 $ curl https://raw.githubusercontent.com/w3ntao/install-omf-theme/refs/heads/main/install.sh | bash
+$ omf theme omega
 ```
 
 ## terminal
@@ -75,11 +82,12 @@ XMODIFIERS=@im=fcitx
 ## install CUDA
 follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
-## Debian/Ubuntu install fonts
-[w3ntao/fonts](https://github.com/w3ntao/fonts)
+## Debian/Ubuntu change windows manager to x11 (to avoid FPS 30 lock)
+https://askubuntu.com/questions/961304/how-do-you-switch-from-wayland-back-to-xorg-in-ubuntu-17-10
 
+edit `/etc/gdm3/custom.conf` and uncomment the line:
 ```
-$ curl https://raw.githubusercontent.com/w3ntao/fonts/refs/heads/master/install.sh | bash
+#WaylandEnable=false
 ```
 
 ## pinyin 拼音
