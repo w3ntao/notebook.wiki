@@ -73,9 +73,8 @@ follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
 ## Debian/Ubuntu install fonts
 ```
-$ mkdir ~/.local/share/fonts
-$ cp -r fonts ~/.local/share/fonts/
-$ fc-cache -fv
+# https://github.com/w3ntao/fonts
+$ curl https://raw.githubusercontent.com/w3ntao/fonts/refs/heads/master/install.sh | bash
 ```
 
 ## pinyin 拼音
