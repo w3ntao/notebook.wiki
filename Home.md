@@ -78,7 +78,7 @@ $ cp -r fonts ~/.local/share/fonts/
 $ fc-cache -fv
 ```
 
-## Debian 拼音
+## pinyin 拼音
 https://muzing.top/posts/3fc249cf
 ```
 $ sudo apt install fcitx5 fcitx5-chinese-addons
