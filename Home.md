@@ -64,6 +64,7 @@ $ git config --global alias.hist \
 
 $ git config --global user.name "Wentao Liu"
 $ git config --global user.email "wentao.liu.zero@outlook.com"
+$ git config core.filemode false
 ```
 
 ## Debian/Ubuntu /etc/environment
