@@ -62,9 +62,9 @@ $ git config --global core.editor "vim"
 $ git config --global alias.hist \
 "log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
 
-$ git config --global user.name "Wentao Liu"
-$ git config --global user.email "wentao.liu.zero@outlook.com"
-$ git config core.filemode false
+$ git config --global user.name "Wentao Liu"; \
+  git config --global user.email "wentao.liu.zero@outlook.com"; \
+  git config --global core.filemode false;
 ```
 
 ## Debian/Ubuntu /etc/environment
