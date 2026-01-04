@@ -58,7 +58,7 @@ $ omf theme omega
 $ sudo apt install fish vim tig wget curl locate tmux cmake silversearcher-ag build-essential mpv fonts-deva-extra python-is-python3 chromium libfuse2
 $ sudo apt download
 
-$ git config --global core.editor "vim"
+$ git config --global core.editor "vim"; \
 $ git config --global alias.hist \
 "log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
 
