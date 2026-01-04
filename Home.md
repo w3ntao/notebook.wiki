@@ -59,7 +59,7 @@ $ sudo apt install fish vim tig wget curl locate tmux cmake silversearcher-ag bu
 $ sudo apt download
 
 $ git config --global core.editor "vim"; \
-$ git config --global alias.hist \
+  git config --global alias.hist \
 "log --pretty=format:'%C(yellow)[%ad]%C(reset) %C(green)[%h]%C(reset) | %s %C(bold cyan)[%an]%C(reset) %C(blue)%d%C(reset)' --graph --date=short"
 
 $ git config --global user.name "Wentao Liu"; \
