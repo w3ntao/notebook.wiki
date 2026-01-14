@@ -94,7 +94,7 @@ edit `/etc/gdm3/custom.conf` and uncomment the line:
 ## pinyin 拼音
 https://muzing.top/posts/3fc249cf
 ```
-$ sudo apt install fcitx5 fcitx5-chinese-addons
+$ sudo apt install fcitx5 fcitx5-chinese-addons fonts-noto-cjk
 
 # add the following to /etc/environment:
 export XMODIFIERS=@im=fcitx
