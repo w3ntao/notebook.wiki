@@ -94,9 +94,9 @@ edit `/etc/gdm3/custom.conf` and uncomment the line:
 #WaylandEnable=false
 ```
 ### Debian (gnome)
-log out
-select gear icon (bottom left)
-select GNOME on Xorg
+1. log out
+2. select gear icon (bottom right)
+3. select GNOME on Xorg
 
 
 ## pinyin 拼音
