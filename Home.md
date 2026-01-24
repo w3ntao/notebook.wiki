@@ -78,6 +78,8 @@ CUDACXX=/usr/local/cuda/bin/nvcc
 GTK_IM_MODULE=fcitx
 QT_IM_MODULE=fcitx
 XMODIFIERS=@im=fcitx
+
+$ fish_add_path /usr/local/cuda/bin
 ```
 
 ## install CUDA
