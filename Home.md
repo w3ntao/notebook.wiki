@@ -85,13 +85,19 @@ $ fish_add_path /usr/local/cuda/bin
 ## install CUDA
 follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
-## Debian/Ubuntu change windows manager to x11 (to avoid FPS 30 lock)
+## Debian change windows manager to x11 (to avoid FPS 30 lock)
+### Ubuntu
 https://askubuntu.com/questions/961304/how-do-you-switch-from-wayland-back-to-xorg-in-ubuntu-17-10
 
 edit `/etc/gdm3/custom.conf` and uncomment the line:
 ```
 #WaylandEnable=false
 ```
+### Debian (gnome)
+log out
+select gear icon (bottom left)
+select GNOME on Xorg
+
 
 ## pinyin 拼音
 https://muzing.top/posts/3fc249cf
