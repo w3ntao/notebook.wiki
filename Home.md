@@ -83,6 +83,12 @@ $ fish_add_path /usr/local/cuda/bin
 ```
 
 ## install CUDA
+
+always update `linux-headers` before installing driver:
+```
+$ sudo apt install linux-headers-$(uname -r)
+```
+
 follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
 ## Debian change windows manager to x11 (to avoid FPS 30 lock)
