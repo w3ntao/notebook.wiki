@@ -71,7 +71,7 @@ $ git config --global user.name "Wentao Liu"; \
 ```
 $ cat /etc/environment
 
-PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/snap/bin"
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/usr/games:/usr/local/games:/snap/bin:~/.npm-global/bin"
 
 CUDACXX=/usr/local/cuda/bin/nvcc
 
