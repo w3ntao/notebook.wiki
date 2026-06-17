@@ -1,16 +1,8 @@
 ## font
 ### fixed width
-* [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)
-* [Fantasque Sans Mono](https://github.com/belluzj/fantasque-sans)
-* [Iosevka, IosevkaTermSlab](https://www.nerdfonts.com/font-downloads)
-* [Input Mono](https://input.djr.com)
-* [Intel One Mono](https://github.com/intel/intel-one-mono)
 * [Nerd Fonts](https://www.nerdfonts.com/font-downloads)
-* [Fira Code](https://github.com/tonsky/FiraCode)
-* [Cascadia Code](https://github.com/microsoft/cascadia-code)
-* [PT Code](https://github.com/w3ntao/PTCode) (PT Mono with Ligature)
-* [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
-* [Consolas](https://www.dafontfree.io/consolas-font/)
+* JetBrains Mono: `apt install fonts-jetbrains-mono`
+* [w3ntao/fonts](https://github.com/w3ntao/fonts)
 
 ### non fixed width
 * [Titillium Web](https://fonts.google.com/specimen/Titillium+Web)
@@ -18,7 +10,6 @@
 * [Linux Biolinum](https://www.dafont.com/linux-biolinum.font)
 
 ### install fonts
-[w3ntao/fonts](https://github.com/w3ntao/fonts)
 ```
 $ curl https://raw.githubusercontent.com/w3ntao/fonts/refs/heads/master/install.sh | bash
 ```
