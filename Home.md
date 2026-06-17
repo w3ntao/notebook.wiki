@@ -91,6 +91,17 @@ $ sudo apt install linux-headers-$(uname -r)
 
 follow https://developer.nvidia.com/cuda-downloads?target_os=Linux
 
+```
+# install cuda-keyring
+$ sudo apt-get install cuda-toolkit-13-3 cuda-drivers
+```
+
+## uninstall CUDA
+```
+$ sudo apt-get install -f -o Dpkg::Options::="--force-overwrite"
+$ sudo apt purge "*nvidia*" "*cuda*" "*cudnn*" --autoremove
+```
+
 ## Debian change windows manager to x11 (to avoid FPS 30 lock)
 ### Ubuntu
 https://askubuntu.com/questions/961304/how-do-you-switch-from-wayland-back-to-xorg-in-ubuntu-17-10
