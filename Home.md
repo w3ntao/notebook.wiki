@@ -1,7 +1,7 @@
 ## font
 ### fixed width
 * [Nerd Fonts](https://www.nerdfonts.com/font-downloads)
-* JetBrains Mono: `apt install fonts-jetbrains-mono`
+* JetBrains Mono: `$ apt install fonts-jetbrains-mono`
 * [w3ntao/fonts](https://github.com/w3ntao/fonts)
 
 ### non fixed width
